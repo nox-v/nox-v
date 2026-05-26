@@ -6,3 +6,6 @@ Previously: AI/ML product management, GTM strategy, and operations across startu
 I spent my early career in demand planning, forecasting, S&OP, and supply chain operations. These roles built the operational instincts behind everything I build today.
 
 Currently building! 🚧
+<br><br>
+
+<div> Check out my personal GitHub for other projects:<br> <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" align="center" /> <a href="https://github.com/noxvoortella">github.com/noxvoortella</a> </div>
